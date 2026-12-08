@@ -663,14 +663,14 @@ public:
      * @return A reference to the underlying data of the specified type.
      */
     template<typename T = uint8_t>
-    T& operator*() { return as<T>(); }
+    T& operator*() { return get_as<T>(); }
     /** ------------------------------------------------------------------------------------------- Dereference Operator (const)
      * @brief Provides access to the underlying data using the dereference operator.
      * @tparam T The type of the reference to return.
      * @return A const reference to the underlying data of the specified type.
      */
     template<typename T = uint8_t>
-    const T& operator*() const { return as<T>(); }
+    const T& operator*() const { return get_as<T>(); }
     /** ------------------------------------------------------------------------------------------- Check Fulfillment
      * @brief Checks if the slice has been fulfilled.
      * @return `true` if the slice has been fulfilled, `false` otherwise.
